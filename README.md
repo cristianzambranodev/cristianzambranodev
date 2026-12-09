@@ -44,8 +44,8 @@
 ## Vista de proyectos
 
 <table>
-<tr><td align="center" width="33%"><a href="https://turniq.site"><img src="https://image.thum.io/get/width/600/crop/380/wait/8/noanimate/https://turniq.site" alt="Turniq" width="100%"></a><br><sub><b>Turniq</b></sub></td><td align="center" width="33%"><a href="https://sitewarden.online"><img src="https://image.thum.io/get/width/600/crop/380/wait/8/noanimate/https://sitewarden.online" alt="Sitewarden" width="100%"></a><br><sub><b>Sitewarden</b></sub></td><td align="center" width="33%"><a href="https://goldfishco.co"><img src="https://image.thum.io/get/width/600/crop/380/wait/8/noanimate/https://goldfishco.co" alt="Goldfish" width="100%"></a><br><sub><b>Goldfish</b></sub></td></tr>
-<tr><td align="center" width="33%"><a href="https://www.fundcolomboalemanabaq.org"><img src="https://image.thum.io/get/width/600/crop/380/wait/8/noanimate/https://www.fundcolomboalemanabaq.org" alt="Fundación Colombo Alemana" width="100%"></a><br><sub><b>Fundación Colombo Alemana</b></sub></td><td align="center" width="33%"><a href="https://arcadiagroup.site"><img src="https://image.thum.io/get/width/600/crop/380/wait/8/noanimate/https://arcadiagroup.site" alt="Arcadia Group" width="100%"></a><br><sub><b>Arcadia Group</b></sub></td><td align="center" width="33%"><a href="https://webkomagency.com"><img src="https://image.thum.io/get/width/600/crop/380/wait/8/noanimate/https://webkomagency.com" alt="Webkom Agency" width="100%"></a><br><sub><b>Webkom Agency</b></sub></td></tr>
+<tr><td align="center" width="33%"><a href="https://turniq.site"><img src="https://image.thum.io/get/width/600/crop/380/wait/8/noanimate/https://turniq.site" alt="Turniq" width="100%"></a><br><sub><b>Turniq</b></sub></td><td align="center" width="33%"><a href="https://sitewarden.online"><img src="https://image.thum.io/get/width/600/crop/380/wait/20/noanimate/https://sitewarden.online" alt="Sitewarden" width="100%"></a><br><sub><b>Sitewarden</b></sub></td><td align="center" width="33%"><a href="https://goldfishco.co"><img src="https://image.thum.io/get/width/600/crop/380/wait/8/noanimate/https://goldfishco.co" alt="Goldfish" width="100%"></a><br><sub><b>Goldfish</b></sub></td></tr>
+<tr><td align="center" width="33%"><a href="https://www.fundcolomboalemanabaq.org"><img src="https://image.thum.io/get/width/600/crop/380/wait/8/noanimate/https://www.fundcolomboalemanabaq.org" alt="Fundación Colombo Alemana" width="100%"></a><br><sub><b>Fundación Colombo Alemana</b></sub></td><td align="center" width="33%"><a href="https://arcadiagroup.site"><img src="https://image.thum.io/get/width/600/crop/380/wait/20/noanimate/https://arcadiagroup.site" alt="Arcadia Group" width="100%"></a><br><sub><b>Arcadia Group</b></sub></td><td align="center" width="33%"><a href="https://webkomagency.com"><img src="https://image.thum.io/get/width/600/crop/380/wait/20/noanimate/https://webkomagency.com" alt="Webkom Agency" width="100%"></a><br><sub><b>Webkom Agency</b></sub></td></tr>
 </table>
 
 ## Actividad
@@ -55,10 +55,6 @@
 <img src="https://streak-stats.demolab.com?user=cristianzambranodev&theme=dark&background=000000&ring=E3FF04&fire=E3FF04&currStreakLabel=E3FF04&border=222222" alt="Racha" />
 
 </div>
-
-<p align="center">
-<img src="https://ghchart.rshah.org/E3FF04/cristianzambranodev" alt="Gráfica de contribuciones" width="100%">
-</p>
 
 ## Hablemos
 
