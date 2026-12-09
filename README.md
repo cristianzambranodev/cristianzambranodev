@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:000000,100:E3FF04&text=Cristian%20Zambrano&fontColor=FFFFFF&fontSize=62&fontAlignY=38&desc=Desarrollador%20web%20%C2%B7%20Fundador%20de%20Webkom&descSize=20&descAlignY=60&animation=fadeIn" width="100%" alt="Cristian Zambrano" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:000000,100:E3FF04&text=Cristian%20Zambrano&fontColor=FFFFFF&fontSize=62&fontAlignY=38&desc=Desarrollador%20web%20%C2%B7%20Webkom&descSize=20&descAlignY=60&animation=fadeIn" width="100%" alt="Cristian Zambrano" />
 
 <a href="https://github.com/Cristianzg22"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&pause=1400&color=E3FF04&center=true&vCenter=true&width=680&lines=Desarrollador+web+en+Colombia;Construyo+productos%2C+no+folletos;Next.js+%C2%B7+React+%C2%B7+TypeScript+%C2%B7+Supabase" alt="Typing" /></a>
 
@@ -16,7 +16,7 @@
 
 ## Sobre mí
 
-- Fundador de **[Webkom](https://webkom.online)**, agencia web: sitios, tiendas online y software a la medida.
+- Desarrollador en **[Webkom](https://webkom.online)**, agencia web: sitios, tiendas online y software a la medida.
 - Construyo productos propios, como **[Turniq](https://turniq.site)** (reservas para barberías) y **[Sitewarden](https://sitewarden.online)** (panel para vigilar y actualizar sitios).
 - Me gusta la velocidad, el diseño cuidado y entregar con fecha y soporte.
 - Trabajo con clientes de Colombia y de otros países.
