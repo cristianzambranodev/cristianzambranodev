@@ -1,0 +1,3 @@
+# Notas
+
+Cambios del perfil.
