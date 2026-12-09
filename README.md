@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:000000,100:E3FF04&text=Cristian%20Zambrano&fontColor=FFFFFF&fontSize=62&fontAlignY=38&desc=Desarrollador%20web%20%C2%B7%20Co-fundador%20de%20Webkom&descSize=20&descAlignY=60&animation=fadeIn" width="100%" alt="Cristian Zambrano" />
 
-<a href="https://github.com/Cristianzg22"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&pause=1400&color=E3FF04&center=true&vCenter=true&width=680&lines=Desarrollador+web+en+Colombia;Construyo+productos%2C+no+folletos;Next.js+%C2%B7+React+%C2%B7+TypeScript+%C2%B7+Supabase" alt="Typing" /></a>
+<a href="https://github.com/cristianzambranodev"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&pause=1400&color=E3FF04&center=true&vCenter=true&width=680&lines=Desarrollador+web+en+Colombia;Construyo+productos%2C+no+folletos;Next.js+%C2%B7+React+%C2%B7+TypeScript+%C2%B7+Supabase" alt="Typing" /></a>
 
 <br/>
 
@@ -38,14 +38,14 @@
 | [Sitewarden](https://sitewarden.online) | Panel para vigilar y actualizar muchos sitios a la vez. |
 | [Goldfish](https://goldfishco.co) | Tienda online de relojes con panel propio. |
 | [Fundación Colombo Alemana](https://www.fundcolomboalemanabaq.org) | Sitio institucional para la fundación. |
-| [EcoMarket-Ecommerce](https://github.com/Cristianzg22/EcoMarket-Ecommerce) | Tienda ecommerce en JavaScript. |
-| [Tienda-Diplomado](https://github.com/Cristianzg22/Tienda-Diplomado) | Tienda de práctica del diplomado. |
+| [EcoMarket-Ecommerce](https://github.com/cristianzambranodev/EcoMarket-Ecommerce) | Tienda ecommerce en JavaScript. |
+| [Tienda-Diplomado](https://github.com/cristianzambranodev/Tienda-Diplomado) | Tienda de práctica del diplomado. |
 
 ## Actividad
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=Cristianzg22&theme=dark&background=000000&ring=E3FF04&fire=E3FF04&currStreakLabel=E3FF04&border=222222" alt="Racha" />
+<img src="https://streak-stats.demolab.com?user=cristianzambranodev&theme=dark&background=000000&ring=E3FF04&fire=E3FF04&currStreakLabel=E3FF04&border=222222" alt="Racha" />
 
 </div>
 
