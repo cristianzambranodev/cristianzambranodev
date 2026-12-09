@@ -8,7 +8,8 @@
 
 <a href="https://cristianzambrano.dev"><img src="https://img.shields.io/badge/Portafolio-000000?style=for-the-badge&logo=googlechrome&logoColor=E3FF04" alt="Portafolio" /></a>
 <a href="https://webkom.online"><img src="https://img.shields.io/badge/Webkom-000000?style=for-the-badge&logo=vercel&logoColor=E3FF04" alt="Webkom" /></a>
-<a href="https://www.instagram.com/webkom.agency/"><img src="https://img.shields.io/badge/@webkom.agency-000000?style=for-the-badge&logo=instagram&logoColor=E3FF04" alt="Instagram" /></a>
+<a href="https://www.linkedin.com/in/cristian-zambrano-2237a3273/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=E3FF04" alt="LinkedIn" /></a>
+<a href="https://www.instagram.com/cczambrano/"><img src="https://img.shields.io/badge/@cczambrano-000000?style=for-the-badge&logo=instagram&logoColor=E3FF04" alt="Instagram" /></a>
 
 </div>
 
@@ -50,6 +51,6 @@
 
 ## Hablemos
 
-Si tu negocio necesita un sitio, una tienda o una herramienta a la medida, escríbeme o cotiza gratis en [webkom.online](https://webkom.online).
+Si tu negocio necesita un sitio, una tienda o una herramienta a la medida, escríbeme por [LinkedIn](https://www.linkedin.com/in/cristian-zambrano-2237a3273/) o [Instagram](https://www.instagram.com/cczambrano/), o cotiza gratis en [webkom.online](https://webkom.online).
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:E3FF04,100:000000&section=footer" width="100%" alt="" />
